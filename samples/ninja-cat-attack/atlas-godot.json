@@ -1,0 +1,47 @@
+{
+  "format": "godot-spriteframes-v1",
+  "image": "spritesheet.png",
+  "fps": 10,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "animations": {
+    "default": {
+      "loop": true,
+      "fps": 10,
+      "frames": [
+        {
+          "region": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          }
+        },
+        {
+          "region": {
+            "x": 256,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          }
+        },
+        {
+          "region": {
+            "x": 512,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          }
+        },
+        {
+          "region": {
+            "x": 768,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          }
+        }
+      ]
+    }
+  }
+}
