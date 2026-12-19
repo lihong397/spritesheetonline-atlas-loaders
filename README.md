@@ -5,6 +5,8 @@ Drop-in loader scripts and CC0 sample 32-bit transparent RGBA PNG sprite sheets 
 - **Online AI Sprite Sheet Maker**: [https://spritesheetonline.com/?utm_source=github.com](https://spritesheetonline.com/?utm_source=github.com)
 - **Free GIF to Sprite Sheet Converter** *(browser-local GIF89a, preserves per-frame `durationMs`, JSON Atlas & CSS `steps()`)*: [https://spritesheetonline.com/gif-to-sprite-sheet?utm_source=github.com](https://spritesheetonline.com/gif-to-sprite-sheet?utm_source=github.com)
 - **Free Sprite Sheet Cutter & Splitter** *(Grid, Tile px & Alpha Auto-Detect, foot-pivot align & lossless PNG ZIP)*: [https://spritesheetonline.com/sprite-sheet-cutter?utm_source=github.com](https://spritesheetonline.com/sprite-sheet-cutter?utm_source=github.com)
+- **Free Video to Sprite Sheet Converter** *(MP4 / WebM / MOV, 0 MB WASM native decode, clip trimmer, Green/Black VFX chroma-key & Engine JSON)*: [https://spritesheetonline.com/video-to-sprite-sheet?utm_source=github.com](https://spritesheetonline.com/video-to-sprite-sheet?utm_source=github.com)
+- **Free Sprite Sheet Packer & Texture Atlas Maker** *(MaxRects BSSF tight packing, Alpha Trim, 1–2px Edge Extrude, POT, Foot Align, $0 commercial OK)*: [https://spritesheetonline.com/sprite-sheet-packer?utm_source=github.com](https://spritesheetonline.com/sprite-sheet-packer?utm_source=github.com)
 - **Step-by-Step Engine Import Guide**: [Unity, Godot & Phaser Sprite Sheet Import Guide](https://spritesheetonline.com/guides/unity-godot-phaser-sprite-sheet-import?utm_source=github.com)
 
 ## What is included
@@ -18,10 +20,12 @@ Drop-in loader scripts and CC0 sample 32-bit transparent RGBA PNG sprite sheets 
 | `samples/ninja-cat-attack/` | CC0 4-frame transparent RGBA PNG katana slash sheet + individual frames + all 3 JSON atlases |
 | `samples/red-cape-knight-pack/` | CC0 16-frame 4×4 transparent RGBA PNG action pack + individual frames + all 3 JSON atlases |
 
-## Free Browser-Local Sprite Sheet Tools ($0 · No Sign-Up · Zero Uploads)
+## Free Browser-Local Sprite Sheet Tools ($0 · Commercial OK · No Sign-Up · Zero Uploads)
 
 - **[GIF to Sprite Sheet Converter](https://spritesheetonline.com/gif-to-sprite-sheet?utm_source=github.com)** — Decode animated GIFs 100% locally in your browser with proper GIF89a disposal compositing, arrange horizontal/vertical/grid layouts, preserve per-frame `durationMs` and FPS metadata in Phaser/Godot/Unity JSON, extract individual frame PNGs, or copy CSS `steps()` animation code.
 - **[Sprite Sheet Cutter & Splitter](https://spritesheetonline.com/sprite-sheet-cutter?utm_source=github.com)** — Split PNG, WebP, or JPEG sprite sheets into individual lossless 32-bit RGBA PNG frames (or ZIP) via automatic grid detection, Grid (Cols × Rows), exact Tile Size (32/64/128/256px), or connected-component Alpha Auto-Detect, with bottom-center foot-pivot alignment and live 2–24 FPS loop preview.
+- **[Video to Sprite Sheet Converter](https://spritesheetonline.com/video-to-sprite-sheet?utm_source=github.com)** — Extract frames from MP4 (H.264), WebM, or MOV videos directly in the browser with native HTML5 decoding (0 MB WASM, works on desktop & mobile). Trim exact start/end seconds (up to 10s / 64 frames), remove Green Screen (with despill) or Black VFX backgrounds, skip duplicate frames, and export transparent RGBA PNG + Phaser 3 / Godot 4 / Unity 2D JSON + CSS `steps()`.
+- **[Sprite Sheet Packer & Texture Atlas Maker](https://spritesheetonline.com/sprite-sheet-packer?utm_source=github.com)** — Combine up to 128 loose PNG, WebP, or JPEG sprites into a single lossless transparent PNG texture atlas with **MaxRects BSSF** tight packing (live fill efficiency % & area saved %), Horizontal Strip, or Uniform Grid. Includes Auto Alpha Trim (preserving `sourceSize` & `spriteSourceSize`), 1–2px Edge Extrude anti-bleed, Power-of-Two (POT) sizing, bottom-center foot-baseline alignment, and free Phaser 3 / Godot 4 / Unity 2D JSON + CSS exports.
 
 ## Atlas coordinate systems at a glance
 
@@ -33,7 +37,7 @@ Drop-in loader scripts and CC0 sample 32-bit transparent RGBA PNG sprite sheets 
 
 ## Quick start
 
-1. Generate your own transparent 2D sprite sheet at **[spritesheetonline.com](https://spritesheetonline.com/?utm_source=github.com)**, convert an animated GIF with **[GIF to Sprite Sheet](https://spritesheetonline.com/gif-to-sprite-sheet?utm_source=github.com)**, or split an existing sheet with **[Sprite Sheet Cutter](https://spritesheetonline.com/sprite-sheet-cutter?utm_source=github.com)**.
+1. Create or prepare your 2D sprite sheet using **[AI Sprite Sheet Maker](https://spritesheetonline.com/?utm_source=github.com)**, **[GIF to Sprite Sheet](https://spritesheetonline.com/gif-to-sprite-sheet?utm_source=github.com)**, **[Video to Sprite Sheet](https://spritesheetonline.com/video-to-sprite-sheet?utm_source=github.com)**, **[Sprite Sheet Packer](https://spritesheetonline.com/sprite-sheet-packer?utm_source=github.com)**, or **[Sprite Sheet Cutter](https://spritesheetonline.com/sprite-sheet-cutter?utm_source=github.com)**.
 2. Copy the loader for your engine (`phaser/`, `godot/`, or `unity/Editor/`) into your project.
 3. Follow the full troubleshooting checklist (crisp pixel filtering, anti-jitter pivot alignment, clean alpha edges) in the **[Unity, Godot & Phaser Import Guide](https://spritesheetonline.com/guides/unity-godot-phaser-sprite-sheet-import?utm_source=github.com)**.
 
