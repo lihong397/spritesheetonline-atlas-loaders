@@ -1,0 +1,36 @@
+{
+  "generator": "SpriteSheet Online \u2014 2D Parallax Background Maker",
+  "url": "https://spritesheetonline.com/2d-parallax-background?utm_source=github.com",
+  "scene": "Neon Cyber City",
+  "baseSpeedPxPerSec": 160,
+  "layers": [
+    {
+      "order": 0,
+      "role": "sky",
+      "file": "sky.png",
+      "scrollScaleX": 0.06,
+      "tileMode": "mirror"
+    },
+    {
+      "order": 1,
+      "role": "far",
+      "file": "far.png",
+      "scrollScaleX": 0.24,
+      "tileMode": "repeat"
+    },
+    {
+      "order": 2,
+      "role": "mid",
+      "file": "mid.png",
+      "scrollScaleX": 0.6,
+      "tileMode": "repeat"
+    },
+    {
+      "order": 3,
+      "role": "ground",
+      "file": "ground.png",
+      "scrollScaleX": 1.0,
+      "tileMode": "repeat"
+    }
+  ]
+}
