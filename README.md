@@ -9,6 +9,8 @@ Drop-in loader scripts and CC0 sample 32-bit transparent RGBA PNG sprite sheets 
 - **Free Sprite Sheet Cutter & Splitter** *(Grid, Tile px & Alpha Auto-Detect, foot-pivot align & lossless PNG ZIP)*: [https://spritesheetonline.com/sprite-sheet-cutter?utm_source=github.com](https://spritesheetonline.com/sprite-sheet-cutter?utm_source=github.com)
 - **Free Video to Sprite Sheet Converter** *(MP4 / WebM / MOV, 0 MB WASM native decode, clip trimmer, Green/Black VFX chroma-key & Engine JSON)*: [https://spritesheetonline.com/video-to-sprite-sheet?utm_source=github.com](https://spritesheetonline.com/video-to-sprite-sheet?utm_source=github.com)
 - **Free Sprite Sheet Packer & Texture Atlas Maker** *(MaxRects BSSF tight packing, Alpha Trim, 1–2px Edge Extrude, POT, Foot Align, $0 commercial OK)*: [https://spritesheetonline.com/sprite-sheet-packer?utm_source=github.com](https://spritesheetonline.com/sprite-sheet-packer?utm_source=github.com)
+- **Free Pixel Art Converter & AI Pixel Sprite Generator** *(16×16–128×128 nearest-neighbor, Game Boy / PICO-8 / Endesga 32 palettes, Bayer/Floyd/Atkinson dithering, Aseprite `.gpl` export)*: [https://spritesheetonline.com/pixel-art-sprite-generator?utm_source=github.com](https://spritesheetonline.com/pixel-art-sprite-generator?utm_source=github.com)
+- **Free 2D Parallax Background Maker & Pixel Background Generator** *(60 FPS multi-layer preview, Repeat/Mirror seamless tiling, playable character runner, Godot 4 `Parallax2D` / Unity C# / Phaser 3 `TileSprite` code + 4s WebM)*: [https://spritesheetonline.com/2d-parallax-background?utm_source=github.com](https://spritesheetonline.com/2d-parallax-background?utm_source=github.com)
 - **Step-by-Step Engine Import Guide**: [Unity, Godot & Phaser Sprite Sheet Import Guide](https://spritesheetonline.com/guides/unity-godot-phaser-sprite-sheet-import?utm_source=github.com)
 
 ## What is included
@@ -18,6 +20,10 @@ Drop-in loader scripts and CC0 sample 32-bit transparent RGBA PNG sprite sheets 
 | `phaser/HeroScene.ts` | Phaser 3 / PixiJS loader for `atlas-phaser.json` (TexturePacker JSON Hash) with `(0.5, 1.0)` foot origin |
 | `godot/sprite_atlas_loader.gd` | Godot 4 `AnimatedSprite2D` GDScript loader for `atlas-godot.json` (`godot-spriteframes-v1`) with Nearest filtering |
 | `unity/Editor/SpriteSheetOnlineImporter.cs` | Unity 2D Editor script using `ISpriteEditorDataProvider` to apply bottom-left `atlas-unity.json` slices & `(0.5, 0.0)` pivots in one click |
+| `parallax/godot/parallax_scroller.gd` | Godot 4.3+ `Parallax2D` multi-layer scroller (`scroll_scale` & `repeat_size`) with Nearest pixel-art setup |
+| `parallax/unity/ParallaxBackgroundController.cs` | Unity 2D C# multi-layer UV parallax scroller (`Point` filter & Repeat/Mirror setup) |
+| `parallax/phaser/ParallaxScene.js` | Phaser 3 runnable `add.tileSprite` + `tilePositionX` multi-layer parallax scene |
+| `parallax/samples/` | 3 CC0 multi-layer 32-bit transparent RGBA PNG parallax scenes (`neon-cyber-city`, `sunset-forest`, `starry-desert-ruins`) + `parallax.json` |
 | `samples/ninja-cat-walk/` | CC0 4-frame transparent RGBA PNG walk sheet + individual frames + all 3 JSON atlases |
 | `samples/ninja-cat-attack/` | CC0 4-frame transparent RGBA PNG katana slash sheet + individual frames + all 3 JSON atlases |
 | `samples/red-cape-knight-pack/` | CC0 16-frame 4×4 transparent RGBA PNG action pack + individual frames + all 3 JSON atlases |
