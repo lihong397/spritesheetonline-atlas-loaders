@@ -9,6 +9,8 @@
 - **無料 スプライトシート分割・切り出し（Sprite Sheet Cutter）** *（グリッド / ピクセルサイズ / Alpha 自動検出、足元揃え、連番PNG ZIP）*: [https://spritesheetonline.com/ja/sprite-sheet-cutter?utm_source=github.com](https://spritesheetonline.com/ja/sprite-sheet-cutter?utm_source=github.com)
 - **無料 動画フレーム抽出・動画連番画像変換（Video to Sprite Sheet）** *（MP4 / WebM / MOV、0 MB WASM、グリーンバック/黒背景自動透過 & ドット絵変換）*: [https://spritesheetonline.com/ja/video-to-sprite-sheet?utm_source=github.com](https://spritesheetonline.com/ja/video-to-sprite-sheet?utm_source=github.com)
 - **無料 テクスチャアトラス作成・Texture Packer 代替（Sprite Sheet Packer）** *（MaxRects BSSF 高密度配置、余白トリム、1〜2px Extrude、POT、商用無料）*: [https://spritesheetonline.com/ja/sprite-sheet-packer?utm_source=github.com](https://spritesheetonline.com/ja/sprite-sheet-packer?utm_source=github.com)
+- **無料 ドット絵メーカー・画像ドット絵変換** *（16×16〜128×128、Game Boy / PICO-8 / ファミコン減色、ディザリング、Aseprite `.gpl` 出力、サーバー送信ゼロ）*: [https://spritesheetonline.com/ja/pixel-art-sprite-generator?utm_source=github.com](https://spritesheetonline.com/ja/pixel-art-sprite-generator?utm_source=github.com)
+- **無料 ドット絵背景作成・2Dパララックス背景メーカー** *（60FPS多層スクロール試走、Repeat/Mirrorシームレス結合、自作キャラ試走、Godot 4 `Parallax2D` / Unity C# / Phaser 3 `TileSprite` コード＆4秒WebM出力）*: [https://spritesheetonline.com/ja/2d-parallax-background?utm_source=github.com](https://spritesheetonline.com/ja/2d-parallax-background?utm_source=github.com)
 - **Unity スプライトシートの作り方＆導入ガイド（Godot・Phaser対応）**: [導入ガイド全文を見る](https://spritesheetonline.com/ja/guides/unity-godot-phaser-sprite-sheet-import?utm_source=github.com)
 
 ## 収録ファイル
@@ -18,6 +20,10 @@
 | `phaser/HeroScene.ts` | Phaser 3 / PixiJS 用ローダー（`atlas-phaser.json`・TexturePacker JSON Hash・足元原点 `(0.5, 1.0)`） |
 | `godot/sprite_atlas_loader.gd` | Godot 4 `AnimatedSprite2D` / `SpriteFrames` 用 GDScript ローダー（`atlas-godot.json`・`Nearest` フィルタ適用） |
 | `unity/Editor/SpriteSheetOnlineImporter.cs` | Unity 2D 用 Editor スクリプト（`ISpriteEditorDataProvider` で左下原点 `atlas-unity.json` を自動スライス＆足元ピボット `(0.5, 0.0)` 一括設定） |
+| `parallax/godot/parallax_scroller.gd` | Godot 4.3+ `Parallax2D` 多層スクロール用 GDScript（`scroll_scale`・`repeat_size`・`Nearest`補間） |
+| `parallax/unity/ParallaxBackgroundController.cs` | Unity 2D 用 C# 多層パララックス制御スクリプト（`Point` フィルタ・Repeat/Mirror対応） |
+| `parallax/phaser/ParallaxScene.js` | Phaser 3 そのまま動く `add.tileSprite` ＋ `tilePositionX` 多層背景シーン |
+| `parallax/samples/` | CC0 3シーン×4枚の独立32-bit透過RGBA PNG背景レイヤー（`neon-cyber-city`・`sunset-forest`・`starry-desert-ruins`）＋ `parallax.json` |
 | `samples/ninja-cat-walk/` | CC0 4コマ透過 RGBA PNG 歩行シート＋個別フレームPNG＋3エンジン用 JSON アトラス |
 | `samples/ninja-cat-attack/` | CC0 4コマ透過 RGBA PNG 斬撃シート＋個別フレームPNG＋3エンジン用 JSON アトラス |
 | `samples/red-cape-knight-pack/` | CC0 16コマ（4×4）透過 RGBA PNG アクションパック＋個別フレームPNG＋3エンジン用 JSON アトラス |
