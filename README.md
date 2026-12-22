@@ -1,6 +1,6 @@
 # SpriteSheet Online — Atlas Loaders (Unity, Godot 4 & Phaser 3)
 
-**English** | [🇯🇵 日本語 (README.ja.md)](./README.ja.md)
+**English** | [🇯🇵 日本語 (README.ja.md)](./README.ja.md) | [🇰🇷 한국어 (README.ko.md)](./README.ko.md)
 
 Drop-in loader scripts and CC0 sample 32-bit transparent RGBA PNG sprite sheets for **[SpriteSheet Online](https://spritesheetonline.com/?utm_source=github.com)**.
 
