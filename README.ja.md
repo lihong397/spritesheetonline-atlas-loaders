@@ -1,6 +1,6 @@
 # SpriteSheet Online — アトラスローダー集（Unity 2D・Godot 4・Phaser 3）
 
-[English](./README.md) | **🇯🇵 日本語**
+[English](./README.md) | **🇯🇵 日本語** | [🇰🇷 한국어 (README.ko.md)](./README.ko.md)
 
 **[SpriteSheet Online（AI スプライトシート作成ツール）](https://spritesheetonline.com/ja?utm_source=github.com)** 向けのコピペ対応ゲームエンジン導入スクリプト（MIT）＆ CC0 透過32-bit RGBA PNG サンプル集です。
 
